@@ -332,9 +332,9 @@ export default function BillingReviewPage() {
     <div style={styles.page}>
       <TopBar />
       <div style={{...styles.content, ...(isMobile && styles.contentMobile)}}>
-        <a href="#" style={{...styles.backLink, ...(isMobile && styles.backLinkMobile)}} onClick={e => e.preventDefault()}>
+        <button style={{...styles.backLink, ...(isMobile && styles.backLinkMobile)}} onClick={() => console.log('Navigate back to plans')}>
           ← Back to plans
-        </a>
+        </button>
         <div style={{
           ...styles.mainGrid,
           ...(isMobile && styles.mainGridMobile),
@@ -462,9 +462,12 @@ const styles = {
     gap: 4,
     fontSize: 13,
     color: "#374151",
-    textDecoration: "none",
+    background: "none",
+    border: "none",
     marginBottom: 20,
     fontWeight: 500,
+    cursor: "pointer",
+    padding: 0,
   },
   backLinkMobile: {
     fontSize: 12,
